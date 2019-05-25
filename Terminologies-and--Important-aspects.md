@@ -33,11 +33,29 @@
 34. Interpretation
 35. Online Learning
 36. Off line Learning
-37. Pathfinding
+37. Path finding
 38. Pattern recognition
 39. Principle of rationality  
 40. Human behavior
-41. 
+41. Quantifier
+42. Recurrence
+43. Random Forest
+44. Rule based System
+45. Statistical classification
+45. Statistical learning
+46. Synthetic intelligence 
+46. Artificial intelligence
+47. State and Space
+48. Weak AI
+49. Watson
+50. Transition
+
+
+
+
+
+
+
 
 
 
