@@ -8,6 +8,38 @@
 9. converting text to voice
 10. converting voice to text
 11. Accuracy
+12. NLP
+13. Reinforcement learning
+14. Transfer learning
+15  Algorithm
+16  Neural network
+17  Abstraction
+18. Autonomous
+19. Reasoning/Rationale/common sense
+20. Augmented Realty
+21. Chat-bots
+22. Dark forest
+23. Data set
+24. Evolving
+25. Expert system
+26. Error driven learning
+27. Feature extracting
+28. Feature abstraction
+29. Feature learning
+30. Fuzzy logic
+31. Fuzzy Rule
+32. Fuzzy set
+33. Heuristic
+34. Interpretation
+35. Online Learning
+36. Off line Learning
+37. Pathfinding
+38. Pattern recognition
+39. Principle of rationality  
+40. Human behavior
+41. 
+
+
 
 ### Machine Learning Algorithms
 1. Supervisory-machine-learning 
