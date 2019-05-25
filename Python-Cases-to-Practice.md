@@ -10,6 +10,10 @@
 * Finger print Auth
 * Image comparison
 * Face detection
+* clarifying images
+* Analyzing data
+
+
 
 
  
