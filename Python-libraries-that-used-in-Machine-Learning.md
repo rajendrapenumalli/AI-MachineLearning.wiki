@@ -1,13 +1,13 @@
  Python libraries that used in Machine Learning are:
-*  Numpy        _**important**_
-*  Scipy        _**important**_
-*  Scikit-learn
-*  Theano
-*  TensorFlow  _**important**_
-*  Keras       _**important**_
-*  PyTorch
-*  Pandas     **_important_**
-*  Matplotlib
+1. Numpy        _**important**_
+1. Scipy        _**important**_
+1. Scikit-learn
+1. Theano
+1. TensorFlow  _**important**_
+1. Keras       _**important**_
+1. PyTorch
+1. Pandas     **_important_**
+1. Matplotlib
 
 
 ***
